@@ -1,0 +1,10 @@
+Envio#10000001
+Productos del envio:2|Total de unidades:7
+Listado de productos e instrucciones de preparacion
+PRODUCTO UNIDADES ETIQUETA # INSTRUCCIONES DE PREPARACION
+Codigo ML: DEMO00001 Codigo universal: N/A SKU: 3 Etiquetado
+PACKX2DEMO-A obligatorio:
+2 Pares Accesorios MarcaDemo #DEMO00001
+Codigo ML: DEMO00002 Codigo universal: N/A SKU: 4 Etiquetado
+DEMO-B obligatorio:
+Accesorio individual MarcaDemo #DEMO00002
